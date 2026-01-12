@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>OQPay Pay-In Explainer – UPI Intent & QR</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root {
+            --primary: #1f3c88;
+            --secondary: #17a2b8;
+            --dark: #1b1b1b;
+            --light: #f5f7fb;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        body {
+            background: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            color: var(--primary);
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 16px;
+            color: #555;
+        }
+
+        .scene {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .scene-number {
+            font-size: 14px;
+            color: var(--secondary);
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .scene-title {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        .time {
+            font-size: 14px;
+            color: #777;
+            margin-bottom: 20px;
+        }
+
+        .block {
+            margin-bottom: 18px;
+        }
+
+        .label {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 6px;
+        }
+
+        .caption {
+            background: #eef3ff;
+            padding: 12px 15px;
+            border-left: 4px solid var(--primary);
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .voiceover {
+            background: #f1f9fb;
+            padding: 12px 15px;
+            border-left: 4px solid var(--secondary);
+            border-radius: 6px;
+            font-size: 15px;
+            font-style: italic;
+        }
+
+        .flow {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+
+        .flow span {
+            background: var(--primary);
+            color: #fff;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #666;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 26px;
+            }
+
+            .scene-title {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Short Explainer Video Script</h1>
+        <p>OQPay Pay-In (UPI Intent & QR) | Duration: 75–90 seconds</p>
+    </header>
+
+    <!-- Scene 1 -->
+    <div class="scene">
+        <div class="scene-number">Scene 1</div>
+        <div class="scene-title">Introduction</div>
+        <div class="time">0–8 seconds</div>
+
+        <div class="block">
+            <div class="label">On-Screen Caption</div>
+            <div class="caption">OQPay – Your Trusted Transactional Service Provider</div>
+        </div>
+
+        <div class="block">
+            <div class="label">Voice-Over</div>
+            <div class="voiceover">
+                “Welcome to OQPay, your trusted transactional service provider, offering fast and secure Pay-In solutions using UPI.”
+            </div>
+        </div>
+    </div>
+
+    <!-- Scene 2 -->
+    <div class="scene">
+        <div class="scene-number">Scene 2</div>
+        <div class="scene-title">Pay-In Overview</div>
+        <div class="time">8–18 seconds</div>
+
+        <div class="block">
+            <div class="label">On-Screen Caption</div>
+            <div class="caption">
+                UPI Pay-In Options<br>
+                • UPI QR Code<br>
+                • UPI Intent
+            </div>
+        </div>
+
+        <div class="block">
+            <div class="label">Voice-Over</div>
+            <div class="voiceover">
+                “OQPay provides two core UPI Pay-In options — UPI QR Code and UPI Intent — enabling users to pay using any UPI-enabled app.”
+            </div>
+        </div>
+    </div>
+
+    <!-- Scene 3 -->
+    <div class="scene">
+        <div class="scene-number">Scene 3</div>
+        <div class="scene-title">Panel Flow – QR Code</div>
+        <div class="time">18–38 seconds</div>
+
+        <div class="block">
+            <div class="label">On-Screen Caption</div>
+            <div class="caption">
+                Pay-In via Client Panel<br>
+                UPI QR Code Flow
+            </div>
+        </div>
+
+        <div class="block">
+            <div class="label">Process Flow</div>
+            <div class="flow">
+                <span>Scan</span>
+                <span>Select App</span>
+                <span>Confirm Payment</span>
+            </div>
+        </div>
+
+        <div class="block">
+            <div class="label">Voice-Over</div>
+            <div class="voiceover">
+                “When a Pay-In transaction is initiated from the OQPay panel, a QR code is generated. Users can scan the QR code using any UPI-supported app. After scanning, the preferred payment app opens, and the user confirms the transaction securely.”
+            </div>
+        </div>
+    </div>
+
+    <!-- Scene 4 -->
+    <div class="scene">
+        <div class="scene-number">Scene 4</div>
+        <div class="scene-title">Panel Flow – UPI Intent</div>
+        <div class="time">38–55 seconds</div>
+
+        <div class="block">
+            <div class="label">On-Screen Caption</div>
+            <div class="caption">UPI Intent Flow</div>
+        </div>
+
+        <div class="block">
+            <div class="label">Voice-Over</div>
+            <div class="voiceover">
+                “Alternatively, a UPI Intent link can be shared directly with the user. Once clicked, all installed UPI apps are displayed, allowing the user to choose one and complete the payment.”
+            </div>
+        </div>
+    </div>
+
+    <!-- Scene 5 -->
+    <div class="scene">
+        <div class="scene-number">Scene 5</div>
+        <div class="scene-title">API Integration Flow</div>
+        <div class="time">55–75 seconds</div>
+
+        <div class="block">
+            <div class="label">On-Screen Caption</div>
+            <div class="caption">Pay-In via API Integration</div>
+        </div>
+
+        <div class="block">
+            <div class="label">Voice-Over</div>
+            <div class="voiceover">
+                “For API integrations, OQPay provides only the UPI Intent. Clients can generate a QR code from this intent if required, giving full control over the payment interface.”
+            </div>
+        </div>
+    </div>
+
+    <!-- Scene 6 -->
+    <div class="scene">
+        <div class="scene-number">Scene 6</div>
+        <div class="scene-title">Closing</div>
+        <div class="time">75–90 seconds</div>
+
+        <div class="block">
+            <div class="label">On-Screen Caption</div>
+            <div class="caption">Secure • Flexible • Scalable Pay-In Solutions</div>
+        </div>
+
+        <div class="block">
+            <div class="label">Voice-Over</div>
+            <div class="voiceover">
+                “With OQPay, businesses get a reliable, flexible, and seamless UPI Pay-In experience — built for scale and simplicity.”
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        © OQPay | Pay-In Explainer Reference Page
+    </footer>
+
+</div>
+
+</body>
+</html>
